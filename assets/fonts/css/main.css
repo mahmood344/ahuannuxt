@@ -1,0 +1,18 @@
+@font-face {
+  font-family: pelak;
+  src: url("~/assets/fonts/PELAK/Farsi_Numeral/ttf/PelakFA-Medium.ttf");
+  font-style: normal;
+  font-weight: 100;
+}
+
+@font-face {
+  font-family: rokh;
+  src: url("~/assets/fonts/Rokh_Pro/WebFonts/woff/Rokh-Bold.woff");
+  font-style: normal;
+  font-weight: 300;
+}
+
+html {
+  font-size: 15px;
+  font-family: pelak;
+}
